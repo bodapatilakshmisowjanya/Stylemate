@@ -1,0 +1,4 @@
+Frontend fix applied:
+1. Added vite.config.js with @vitejs/plugin-react.
+2. Added default React import to all JSX files.
+3. If the browser still shows "React is not defined", stop npm run dev, delete node_modules/.vite, run npm install, npm run dev, then hard refresh.

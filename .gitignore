@@ -1,0 +1,8 @@
+backend/venv/
+frontend/node_modules/
+backend/stylemate_ai.db
+__pycache__/
+*.pyc
+.env
+.DS_Store
+dist/
